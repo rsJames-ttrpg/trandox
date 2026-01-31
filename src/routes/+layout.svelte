@@ -5,6 +5,7 @@
 	import favicon from '$lib/assets/favicon.svg';
 	import Header from '$lib/components/Header.svelte';
 	import BottomNav from '$lib/components/BottomNav.svelte';
+	import PWAUpdatePrompt from '$lib/components/PWAUpdatePrompt.svelte';
 
 	let { children } = $props();
 </script>
@@ -24,6 +25,8 @@
 		Trandox is an independent project and is not affiliated with any company.
 	</footer>
 </div>
+
+<PWAUpdatePrompt />
 
 <div style="display:none">
 	{#each locales as locale (locale)}

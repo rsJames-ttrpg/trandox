@@ -116,7 +116,7 @@
 					<input
 						type="checkbox"
 						bind:checked={includeRanges}
-						class="h-4 w-4 rounded border-gray-700 bg-gray-800 text-pink-500 focus:ring-pink-500 focus:ring-offset-gray-900"
+						class="h-4 w-4 rounded border-gray-700 bg-gray-800 text-trans-pink focus:ring-trans-pink focus:ring-offset-gray-900"
 					/>
 					<div>
 						<span class="text-sm font-medium">Include reference ranges</span>
@@ -128,7 +128,7 @@
 					<input
 						type="checkbox"
 						bind:checked={enableEncryption}
-						class="h-4 w-4 rounded border-gray-700 bg-gray-800 text-pink-500 focus:ring-pink-500 focus:ring-offset-gray-900"
+						class="h-4 w-4 rounded border-gray-700 bg-gray-800 text-trans-pink focus:ring-trans-pink focus:ring-offset-gray-900"
 					/>
 					<div>
 						<span class="text-sm font-medium">Encrypt with password</span>
@@ -147,7 +147,7 @@
 								type="password"
 								bind:value={password}
 								placeholder="Enter password (min. 8 characters)"
-								class="w-full rounded-lg border border-gray-700 bg-gray-800 px-3 py-2 text-sm placeholder-gray-500 focus:border-pink-500 focus:outline-none focus:ring-1 focus:ring-pink-500"
+								class="w-full rounded-lg border border-gray-700 bg-gray-800 px-3 py-2 text-sm placeholder-gray-500 focus:border-trans-pink focus:outline-none focus:ring-1 focus:ring-trans-pink"
 							/>
 						</div>
 						<div>
@@ -159,7 +159,7 @@
 								type="password"
 								bind:value={passwordConfirm}
 								placeholder="Re-enter password"
-								class="w-full rounded-lg border border-gray-700 bg-gray-800 px-3 py-2 text-sm placeholder-gray-500 focus:border-pink-500 focus:outline-none focus:ring-1 focus:ring-pink-500"
+								class="w-full rounded-lg border border-gray-700 bg-gray-800 px-3 py-2 text-sm placeholder-gray-500 focus:border-trans-pink focus:outline-none focus:ring-1 focus:ring-trans-pink"
 							/>
 						</div>
 					</div>
@@ -184,7 +184,7 @@
 					type="button"
 					onclick={handleExport}
 					disabled={isExporting}
-					class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-pink-500 to-violet-500 px-4 py-2.5 text-sm font-medium text-white transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50"
+					class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-trans-pink to-trans-blue px-4 py-2.5 text-sm font-medium text-white transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50"
 				>
 					{#if isExporting}
 						<svg class="h-4 w-4 animate-spin" viewBox="0 0 24 24" fill="none">

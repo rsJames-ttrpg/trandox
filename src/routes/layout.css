@@ -3,17 +3,36 @@
 @plugin '@tailwindcss/typography';
 
 @theme {
-	--color-primary-50: #fdf2f8;
-	--color-primary-100: #fce7f3;
-	--color-primary-200: #fbcfe8;
-	--color-primary-300: #f9a8d4;
-	--color-primary-400: #f472b6;
-	--color-primary-500: #ec4899;
-	--color-primary-600: #db2777;
-	--color-primary-700: #be185d;
-	--color-primary-800: #9d174d;
-	--color-primary-900: #831843;
-	--color-primary-950: #500724;
+	/* Trans flag inspired palette */
+	--color-trans-blue: #5BCEFA;
+	--color-trans-pink: #F5A9B8;
+	--color-trans-white: #FFFFFF;
+
+	/* Primary based on trans pink */
+	--color-primary-50: #fef7f9;
+	--color-primary-100: #fdeef2;
+	--color-primary-200: #fbd5df;
+	--color-primary-300: #F5A9B8;
+	--color-primary-400: #f08da3;
+	--color-primary-500: #e8718e;
+	--color-primary-600: #d94d6f;
+	--color-primary-700: #b93d5a;
+	--color-primary-800: #9a344c;
+	--color-primary-900: #812f43;
+	--color-primary-950: #4a1524;
+
+	/* Accent based on trans blue */
+	--color-accent-50: #f0faff;
+	--color-accent-100: #e0f4fe;
+	--color-accent-200: #b9ebfe;
+	--color-accent-300: #5BCEFA;
+	--color-accent-400: #38bef5;
+	--color-accent-500: #0ea5e5;
+	--color-accent-600: #0284c4;
+	--color-accent-700: #03699e;
+	--color-accent-800: #075882;
+	--color-accent-900: #0c4a6c;
+	--color-accent-950: #082f48;
 }
 
 html {

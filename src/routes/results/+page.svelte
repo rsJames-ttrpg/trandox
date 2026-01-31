@@ -75,7 +75,7 @@
 			<p class="mt-2 text-gray-500">Upload a blood test PDF to see your results here</p>
 			<a
 				href="/upload"
-				class="mt-6 inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-pink-500 to-violet-500 px-6 py-3 font-medium text-white transition-opacity hover:opacity-90"
+				class="mt-6 inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-trans-pink to-trans-blue px-6 py-3 font-medium text-white transition-opacity hover:opacity-90"
 			>
 				Upload PDF
 			</a>
@@ -99,7 +99,7 @@
 						type="button"
 						class="w-full overflow-hidden rounded-lg border p-4 text-left transition-colors
 							{selectedReport?.id === report.id
-								? 'border-pink-500 bg-pink-500/10'
+								? 'border-trans-pink bg-trans-pink/10'
 								: 'border-gray-800 bg-gray-800/30 hover:border-gray-700'}"
 						onclick={() => selectedReport = report}
 					>

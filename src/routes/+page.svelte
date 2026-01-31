@@ -39,7 +39,7 @@
 			<p class="mt-2 text-gray-500">Upload your first blood test PDF to get started</p>
 			<a
 				href="/upload"
-				class="mt-6 inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-pink-500 to-violet-500 px-6 py-3 font-medium text-white transition-opacity hover:opacity-90"
+				class="mt-6 inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-trans-pink to-trans-blue px-6 py-3 font-medium text-white transition-opacity hover:opacity-90"
 			>
 				<svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
 					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
@@ -82,8 +82,8 @@
 
 		<div class="rounded-xl border border-gray-800 bg-gray-800/30 p-6">
 			<div class="flex items-center gap-3">
-				<div class="rounded-lg bg-violet-500/10 p-2">
-					<svg class="h-6 w-6 text-violet-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+				<div class="rounded-lg bg-trans-blue/10 p-2">
+					<svg class="h-6 w-6 text-trans-blue" fill="none" viewBox="0 0 24 24" stroke="currentColor">
 						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
 					</svg>
 				</div>
@@ -129,7 +129,7 @@
 				</div>
 				<a
 					href="/results"
-					class="shrink-0 text-sm text-pink-400 hover:text-pink-300"
+					class="shrink-0 text-sm text-trans-pink hover:text-trans-pink/80"
 				>
 					View all results
 				</a>

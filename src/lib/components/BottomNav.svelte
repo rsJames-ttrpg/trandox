@@ -22,7 +22,7 @@
 				href={item.href}
 				class="flex flex-col items-center gap-1 px-3 py-2 text-xs font-medium transition-colors
 					{isActive(item.href)
-						? 'text-pink-500'
+						? 'text-trans-pink'
 						: 'text-gray-400 hover:text-white'}"
 			>
 				{#if item.icon === 'chart'}

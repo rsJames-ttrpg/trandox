@@ -20,7 +20,7 @@
 		<div class="flex h-16 items-center justify-between">
 			<div class="flex items-center gap-3">
 				<img src="/icon.svg" alt="Trandox" class="h-8 w-8" />
-				<span class="text-xl font-bold bg-gradient-to-r from-pink-500 to-violet-500 bg-clip-text text-transparent">
+				<span class="text-xl font-bold bg-gradient-to-r from-trans-pink to-trans-blue bg-clip-text text-transparent">
 					Trandox
 				</span>
 			</div>

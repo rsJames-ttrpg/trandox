@@ -96,13 +96,13 @@
 
 			<div class="mt-4 space-y-3">
 				{#each profiles as profile (profile.value)}
-					<label class="flex cursor-pointer items-start gap-3 rounded-lg border border-gray-700 p-4 transition-colors hover:border-gray-600 has-[:checked]:border-pink-500 has-[:checked]:bg-pink-500/5">
+					<label class="flex cursor-pointer items-start gap-3 rounded-lg border border-gray-700 p-4 transition-colors hover:border-gray-600 has-[:checked]:border-trans-pink has-[:checked]:bg-trans-pink/5">
 						<input
 							type="radio"
 							name="hormoneProfile"
 							value={profile.value}
 							bind:group={hormoneProfile}
-							class="mt-0.5 text-pink-500 focus:ring-pink-500"
+							class="mt-0.5 text-trans-pink focus:ring-trans-pink"
 						/>
 						<div>
 							<p class="font-medium">{profile.label}</p>
@@ -173,7 +173,7 @@
 			{/if}
 			<button
 				type="button"
-				class="rounded-lg bg-gradient-to-r from-pink-500 to-violet-500 px-6 py-2 font-medium hover:opacity-90"
+				class="rounded-lg bg-gradient-to-r from-trans-pink to-trans-blue px-6 py-2 font-medium hover:opacity-90"
 				onclick={handleSave}
 			>
 				Save Settings

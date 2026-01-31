@@ -147,7 +147,7 @@
 					type="button"
 					class="rounded-lg border px-4 py-2 text-sm font-medium transition-colors
 						{selectedProfile === profile.key
-							? 'border-pink-500 bg-pink-500/10 text-pink-400'
+							? 'border-trans-pink bg-trans-pink/10 text-trans-pink'
 							: 'border-gray-700 text-gray-400 hover:border-gray-600 hover:text-white'}"
 					onclick={() => selectedProfile = profile.key}
 				>
@@ -239,7 +239,7 @@
 								<span class="text-gray-400">{conv.from}</span>
 								<span class="text-gray-600">→</span>
 								<span class="text-gray-400">{conv.to}</span>
-								<span class="rounded bg-gray-800 px-2 py-0.5 font-mono text-xs text-pink-400">{conv.factor}</span>
+								<span class="rounded bg-gray-800 px-2 py-0.5 font-mono text-xs text-trans-pink">{conv.factor}</span>
 								<span class="text-xs text-gray-500">({conv.example})</span>
 							</div>
 						{/each}
@@ -269,7 +269,7 @@
 							href={ref.url}
 							target="_blank"
 							rel="noopener noreferrer"
-							class="flex-shrink-0 rounded-lg border border-gray-700 px-3 py-1.5 text-xs font-medium text-gray-400 transition-colors hover:border-pink-500 hover:text-pink-400"
+							class="flex-shrink-0 rounded-lg border border-gray-700 px-3 py-1.5 text-xs font-medium text-gray-400 transition-colors hover:border-trans-pink hover:text-trans-pink"
 						>
 							View source
 						</a>
