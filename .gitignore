@@ -23,6 +23,9 @@ Thumbs.db
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
+# PWA dev artifacts
+dev-dist
+
 # Cloudflare Types
 /worker-configuration.d.ts
 
